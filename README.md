@@ -1,5 +1,5 @@
 # 🐼 Pandas-notes-and-exercises
--Pandas is a Python library used for working with data sets
+Pandas is a Python library used for working with data sets
 ```python
 import pandas as pd
 import numpy as np
